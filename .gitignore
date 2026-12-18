@@ -1,0 +1,19 @@
+# Data (download with: python -m src.download_data)
+data/raw/*.csv
+data/processed/*.csv
+data/*.db
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
