@@ -96,7 +96,7 @@ olist-delivery-retention/
 
 ```bash
 # 1. Clone and enter the project
-git clone https://github.com/<your-username>/olist-delivery-retention.git
+git clone https://github.com/nicat1707/olist-delivery-retention.git
 cd olist-delivery-retention
 
 # 2. Create and activate a virtual environment
@@ -139,4 +139,4 @@ Data: [Olist Brazilian E-Commerce Public Dataset](https://github.com/olist/work-
 
 ## 👤 Author
 
-**Your Name**: Computer Engineering student · [LinkedIn](https://linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
+**Nicat Abdullayev**: Computer Engineering student · [GitHub](https://github.com/nicat1707)
