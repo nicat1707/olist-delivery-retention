@@ -1,0 +1,85 @@
+{
+  "period": "Jan 2017 - Aug 2018",
+  "orders": 99092,
+  "customers": 95774,
+  "sellers": 3059,
+  "gmv_brl": 15688396.64,
+  "avg_order_value_brl": 160.2410156784638,
+  "delivered_orders": 96203,
+  "late_rate": 0.06788769580990198,
+  "late_orders": 6531,
+  "median_promised_days": 24.0,
+  "median_actual_days": 10.209988425925927,
+  "median_buffer_days": 12.0,
+  "late_median_days_late": 7.0,
+  "worst_months": {
+    "2018-03": 0.1896,
+    "2018-02": 0.1413,
+    "2017-11": 0.124
+  },
+  "best_month_late_rate": 0.0116,
+  "seller_handling_days_peak": 3.2573956767618615,
+  "seller_handling_days_other": 2.642642236774282,
+  "carrier_transit_days_peak": 12.443611129433306,
+  "carrier_transit_days_other": 8.484975993480877,
+  "late_rate_peak_months": 0.15149189292909912,
+  "late_rate_other_months": 0.04476027442706053,
+  "avg_review_score": 4.156299706990373,
+  "avg_review_on_time": 4.291157408445651,
+  "avg_review_late": 2.270617748510505,
+  "negative_review_rate": 0.12796149016324823,
+  "negative_rate_on_time": 0.0924738175865085,
+  "negative_rate_late": 0.6241768579492004,
+  "negative_review_lift": 6.749768466791026,
+  "negative_review_ztest": {
+    "z": 122.8017223075795,
+    "p_value": 0.0
+  },
+  "share_negative_reviews_from_late": 0.32556427870461235,
+  "avoidable_negative_reviews": 3391,
+  "one_star_rate_by_bucket": {
+    "10+ days early": 0.0639,
+    "5-9 days early": 0.0675,
+    "0-4 days early": 0.0786,
+    "1-3 days late": 0.2512,
+    "4-7 days late": 0.5858,
+    "8-14 days late": 0.7061,
+    "15+ days late": 0.6894
+  },
+  "missed_handoff_rate": 0.08925409818992272,
+  "late_rate_handoff_met": 0.053940627572957645,
+  "late_rate_handoff_missed": 0.21131855309218203,
+  "handoff_late_lift": 3.9176139136750336,
+  "share_late_with_missed_handoff": 0.2774203431372549,
+  "ranked_sellers": 417,
+  "problem_sellers": 27,
+  "problem_sellers_share_of_orders": 0.033460494994958574,
+  "problem_sellers_share_of_late": 0.08191701117746134,
+  "min_seller_orders": 50,
+  "worst_states": {
+    "AL": 0.2146,
+    "MA": 0.1753,
+    "SE": 0.1536
+  },
+  "best_states": {
+    "MG": 0.0459,
+    "SP": 0.045,
+    "PR": 0.0406
+  },
+  "repeat_window_days": 180,
+  "repeat_rate_overall": 0.03190485516406431,
+  "repeat_rate_on_time": 0.03218034761658923,
+  "repeat_rate_late": 0.028179937952430196,
+  "repeat_ztest": {
+    "z": -1.3660492878323376,
+    "p_value": 0.17192349382996763
+  },
+  "one_time_customer_share": 0.968937289869902,
+  "top_categories_revenue_share": {
+    "health beauty": 0.0933,
+    "watches gifts": 0.0883,
+    "bed bath table": 0.0776,
+    "sports leisure": 0.0723,
+    "computers accessories": 0.0674
+  }
+}

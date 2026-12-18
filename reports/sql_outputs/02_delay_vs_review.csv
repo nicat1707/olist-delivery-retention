@@ -1,0 +1,8 @@
+delay_bucket,min_delay_days,orders,avg_review_score,negative_review_rate,one_star_rate,five_star_rate
+10+ days early,-147.0,61270,4.325,0.0886,0.0639,0.6398
+5-9 days early,-9.0,20027,4.256,0.0959,0.0675,0.6013
+0-4 days early,-4.0,7885,4.121,0.1136,0.0786,0.5452
+1-3 days late,1.0,1851,3.291,0.3214,0.2512,0.3317
+4-7 days late,4.0,1748,2.103,0.6768,0.5858,0.1407
+8-14 days late,8.0,1446,1.671,0.8015,0.7061,0.0685
+15+ days late,15.0,1333,1.725,0.7832,0.6894,0.072
